@@ -1,0 +1,4 @@
+test,statistic,p_value,effect_size
+ANOVA (attendance ~ quintile),156.82,9.71e-72,eta^2 = 0.680
+Chi-square (quality x quintile),32.42,7.83e-05,Cramer's V = 0.232
+t-test (Metro vs Regional),6.16,2.51e-09,Cohen's d = 0.717

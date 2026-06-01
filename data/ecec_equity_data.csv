@@ -1,0 +1,301 @@
+area_id,seifa_quintile,region,attendance_600_rate,quality_rating
+NSW_001,2,Regional,59.9,Working Towards NQS
+NSW_002,4,Regional,69.7,Meeting NQS
+NSW_003,1,Regional,59.5,Exceeding NQS
+NSW_004,2,Regional,60.2,Working Towards NQS
+NSW_005,2,Metro,62.1,Exceeding NQS
+NSW_006,2,Metro,60.6,Exceeding NQS
+NSW_007,5,Metro,74.0,Meeting NQS
+NSW_008,4,Metro,70.8,Meeting NQS
+NSW_009,5,Metro,74.3,Meeting NQS
+NSW_010,5,Metro,74.3,Meeting NQS
+NSW_011,1,Regional,62.6,Meeting NQS
+NSW_012,1,Metro,52.7,Exceeding NQS
+NSW_013,5,Regional,64.0,Meeting NQS
+NSW_014,1,Regional,56.5,Working Towards NQS
+NSW_015,1,Metro,63.5,Working Towards NQS
+NSW_016,1,Regional,53.9,Meeting NQS
+NSW_017,5,Regional,75.6,Exceeding NQS
+NSW_018,2,Regional,65.9,Exceeding NQS
+NSW_019,2,Metro,61.4,Meeting NQS
+NSW_020,1,Regional,55.9,Meeting NQS
+NSW_021,3,Regional,60.3,Meeting NQS
+NSW_022,3,Metro,64.1,Exceeding NQS
+NSW_023,5,Metro,73.6,Exceeding NQS
+NSW_024,4,Regional,70.9,Exceeding NQS
+NSW_025,5,Metro,81.2,Exceeding NQS
+NSW_026,1,Regional,57.8,Meeting NQS
+NSW_027,3,Metro,63.2,Meeting NQS
+NSW_028,3,Regional,60.5,Meeting NQS
+NSW_029,4,Regional,66.5,Meeting NQS
+NSW_030,1,Regional,55.1,Meeting NQS
+NSW_031,2,Metro,64.7,Working Towards NQS
+NSW_032,3,Regional,57.7,Meeting NQS
+NSW_033,1,Metro,53.9,Meeting NQS
+NSW_034,5,Regional,79.4,Meeting NQS
+NSW_035,4,Regional,69.9,Meeting NQS
+NSW_036,4,Metro,72.7,Meeting NQS
+NSW_037,3,Regional,58.1,Exceeding NQS
+NSW_038,3,Regional,67.8,Exceeding NQS
+NSW_039,2,Regional,61.6,Meeting NQS
+NSW_040,2,Regional,53.6,Meeting NQS
+NSW_041,1,Metro,53.2,Exceeding NQS
+NSW_042,2,Regional,62.0,Exceeding NQS
+NSW_043,4,Metro,65.8,Meeting NQS
+NSW_044,3,Metro,69.2,Meeting NQS
+NSW_045,5,Metro,73.2,Exceeding NQS
+NSW_046,2,Metro,65.1,Meeting NQS
+NSW_047,4,Regional,71.7,Meeting NQS
+NSW_048,5,Metro,82.8,Exceeding NQS
+NSW_049,5,Regional,65.3,Meeting NQS
+NSW_050,2,Regional,53.6,Working Towards NQS
+NSW_051,2,Metro,62.0,Exceeding NQS
+NSW_052,2,Metro,69.2,Meeting NQS
+NSW_053,4,Metro,73.1,Meeting NQS
+NSW_054,5,Metro,69.9,Meeting NQS
+NSW_055,3,Metro,70.4,Working Towards NQS
+NSW_056,2,Regional,59.1,Working Towards NQS
+NSW_057,1,Metro,63.3,Meeting NQS
+NSW_058,2,Regional,54.8,Exceeding NQS
+NSW_059,1,Regional,58.9,Meeting NQS
+NSW_060,1,Metro,63.7,Working Towards NQS
+NSW_061,4,Metro,67.1,Meeting NQS
+NSW_062,3,Metro,67.3,Exceeding NQS
+NSW_063,5,Regional,74.1,Meeting NQS
+NSW_064,2,Regional,60.3,Meeting NQS
+NSW_065,2,Regional,56.0,Working Towards NQS
+NSW_066,5,Metro,79.4,Exceeding NQS
+NSW_067,4,Regional,64.4,Meeting NQS
+NSW_068,2,Metro,62.8,Meeting NQS
+NSW_069,2,Metro,64.4,Meeting NQS
+NSW_070,4,Metro,72.5,Exceeding NQS
+NSW_071,2,Metro,64.9,Meeting NQS
+NSW_072,3,Metro,59.5,Meeting NQS
+NSW_073,3,Metro,57.6,Meeting NQS
+NSW_074,3,Regional,64.6,Meeting NQS
+NSW_075,3,Regional,65.1,Exceeding NQS
+NSW_076,5,Metro,80.9,Meeting NQS
+NSW_077,2,Regional,58.5,Working Towards NQS
+NSW_078,5,Metro,74.7,Meeting NQS
+NSW_079,1,Regional,49.1,Meeting NQS
+NSW_080,1,Metro,59.7,Exceeding NQS
+NSW_081,2,Regional,65.1,Working Towards NQS
+NSW_082,2,Regional,57.8,Working Towards NQS
+NSW_083,4,Regional,69.9,Meeting NQS
+NSW_084,1,Metro,62.9,Meeting NQS
+NSW_085,2,Metro,67.2,Meeting NQS
+NSW_086,5,Regional,76.1,Exceeding NQS
+NSW_087,5,Regional,76.4,Exceeding NQS
+NSW_088,3,Metro,53.2,Meeting NQS
+NSW_089,5,Regional,64.8,Meeting NQS
+NSW_090,2,Metro,63.9,Meeting NQS
+NSW_091,1,Metro,51.4,Meeting NQS
+NSW_092,5,Metro,79.2,Meeting NQS
+NSW_093,1,Regional,52.8,Meeting NQS
+NSW_094,2,Regional,53.1,Working Towards NQS
+NSW_095,3,Regional,67.2,Meeting NQS
+NSW_096,4,Regional,65.4,Exceeding NQS
+NSW_097,1,Regional,51.2,Exceeding NQS
+NSW_098,2,Metro,65.4,Exceeding NQS
+NSW_099,1,Regional,54.2,Working Towards NQS
+NSW_100,1,Regional,50.3,Working Towards NQS
+NSW_101,1,Metro,53.7,Meeting NQS
+NSW_102,4,Regional,61.4,Working Towards NQS
+NSW_103,3,Regional,70.2,Exceeding NQS
+NSW_104,2,Regional,64.6,Meeting NQS
+NSW_105,4,Metro,71.1,Meeting NQS
+NSW_106,2,Regional,56.6,Meeting NQS
+NSW_107,5,Regional,74.2,Meeting NQS
+NSW_108,2,Metro,61.5,Exceeding NQS
+NSW_109,4,Metro,74.1,Meeting NQS
+NSW_110,2,Metro,64.9,Meeting NQS
+NSW_111,3,Regional,63.9,Meeting NQS
+NSW_112,3,Metro,65.5,Exceeding NQS
+NSW_113,5,Metro,77.7,Exceeding NQS
+NSW_114,2,Metro,62.3,Meeting NQS
+NSW_115,1,Regional,48.4,Meeting NQS
+NSW_116,3,Metro,67.8,Meeting NQS
+NSW_117,4,Metro,78.1,Meeting NQS
+NSW_118,2,Regional,57.9,Working Towards NQS
+NSW_119,5,Metro,76.3,Exceeding NQS
+NSW_120,3,Metro,65.3,Working Towards NQS
+NSW_121,3,Metro,67.8,Working Towards NQS
+NSW_122,3,Regional,62.4,Exceeding NQS
+NSW_123,3,Regional,73.1,Meeting NQS
+NSW_124,3,Regional,65.5,Meeting NQS
+NSW_125,3,Metro,66.8,Meeting NQS
+NSW_126,3,Regional,64.9,Meeting NQS
+NSW_127,5,Metro,75.7,Meeting NQS
+NSW_128,5,Regional,78.2,Meeting NQS
+NSW_129,3,Regional,60.9,Meeting NQS
+NSW_130,1,Regional,51.8,Meeting NQS
+NSW_131,2,Regional,61.6,Meeting NQS
+NSW_132,2,Regional,58.5,Meeting NQS
+NSW_133,4,Regional,65.4,Meeting NQS
+NSW_134,3,Regional,56.2,Exceeding NQS
+NSW_135,1,Regional,55.0,Exceeding NQS
+NSW_136,3,Regional,61.3,Meeting NQS
+NSW_137,1,Regional,59.4,Meeting NQS
+NSW_138,1,Regional,50.7,Meeting NQS
+NSW_139,1,Regional,56.7,Working Towards NQS
+NSW_140,2,Metro,62.2,Meeting NQS
+NSW_141,5,Metro,72.6,Meeting NQS
+NSW_142,1,Regional,60.2,Meeting NQS
+NSW_143,4,Metro,76.9,Exceeding NQS
+NSW_144,1,Regional,53.9,Meeting NQS
+NSW_145,1,Metro,57.3,Exceeding NQS
+NSW_146,2,Metro,54.1,Meeting NQS
+NSW_147,1,Regional,58.9,Working Towards NQS
+NSW_148,3,Metro,66.2,Meeting NQS
+NSW_149,1,Regional,59.8,Meeting NQS
+NSW_150,5,Metro,73.7,Meeting NQS
+NSW_151,3,Metro,69.0,Exceeding NQS
+NSW_152,1,Metro,60.1,Meeting NQS
+NSW_153,1,Metro,60.3,Meeting NQS
+NSW_154,4,Regional,66.4,Exceeding NQS
+NSW_155,2,Metro,59.9,Meeting NQS
+NSW_156,3,Metro,62.3,Exceeding NQS
+NSW_157,4,Regional,68.9,Exceeding NQS
+NSW_158,3,Regional,60.5,Working Towards NQS
+NSW_159,4,Regional,70.2,Exceeding NQS
+NSW_160,1,Regional,47.6,Meeting NQS
+NSW_161,4,Regional,73.5,Working Towards NQS
+NSW_162,5,Metro,77.5,Exceeding NQS
+NSW_163,3,Regional,64.1,Meeting NQS
+NSW_164,2,Regional,56.4,Meeting NQS
+NSW_165,2,Regional,56.2,Working Towards NQS
+NSW_166,3,Regional,61.9,Exceeding NQS
+NSW_167,4,Metro,73.7,Meeting NQS
+NSW_168,3,Regional,64.6,Exceeding NQS
+NSW_169,1,Regional,56.8,Working Towards NQS
+NSW_170,2,Regional,63.2,Exceeding NQS
+NSW_171,1,Metro,60.8,Meeting NQS
+NSW_172,3,Regional,67.1,Meeting NQS
+NSW_173,2,Regional,59.3,Meeting NQS
+NSW_174,1,Regional,51.1,Exceeding NQS
+NSW_175,4,Metro,76.7,Meeting NQS
+NSW_176,4,Regional,73.4,Exceeding NQS
+NSW_177,2,Regional,52.7,Meeting NQS
+NSW_178,1,Metro,57.3,Meeting NQS
+NSW_179,3,Metro,76.1,Exceeding NQS
+NSW_180,2,Regional,64.7,Meeting NQS
+NSW_181,2,Regional,63.7,Meeting NQS
+NSW_182,2,Regional,50.3,Meeting NQS
+NSW_183,1,Metro,56.7,Meeting NQS
+NSW_184,1,Regional,52.2,Meeting NQS
+NSW_185,5,Metro,75.0,Meeting NQS
+NSW_186,3,Metro,66.4,Meeting NQS
+NSW_187,3,Regional,68.0,Exceeding NQS
+NSW_188,1,Regional,53.1,Meeting NQS
+NSW_189,4,Metro,70.2,Meeting NQS
+NSW_190,4,Regional,64.4,Exceeding NQS
+NSW_191,5,Metro,69.4,Meeting NQS
+NSW_192,2,Metro,63.9,Meeting NQS
+NSW_193,1,Regional,59.5,Working Towards NQS
+NSW_194,5,Regional,72.2,Meeting NQS
+NSW_195,5,Metro,81.0,Exceeding NQS
+NSW_196,3,Metro,65.0,Exceeding NQS
+NSW_197,5,Metro,77.4,Meeting NQS
+NSW_198,1,Regional,47.0,Meeting NQS
+NSW_199,3,Regional,65.1,Exceeding NQS
+NSW_200,4,Metro,78.0,Exceeding NQS
+NSW_201,2,Regional,56.5,Working Towards NQS
+NSW_202,2,Regional,61.4,Meeting NQS
+NSW_203,3,Regional,65.3,Meeting NQS
+NSW_204,2,Metro,61.1,Meeting NQS
+NSW_205,3,Metro,67.6,Meeting NQS
+NSW_206,2,Regional,58.6,Meeting NQS
+NSW_207,3,Regional,60.8,Working Towards NQS
+NSW_208,2,Regional,59.2,Meeting NQS
+NSW_209,3,Regional,62.4,Exceeding NQS
+NSW_210,4,Regional,68.3,Working Towards NQS
+NSW_211,3,Metro,57.7,Meeting NQS
+NSW_212,3,Regional,62.0,Meeting NQS
+NSW_213,2,Regional,63.7,Meeting NQS
+NSW_214,1,Regional,57.7,Meeting NQS
+NSW_215,4,Regional,72.8,Meeting NQS
+NSW_216,5,Metro,75.0,Exceeding NQS
+NSW_217,4,Metro,75.1,Meeting NQS
+NSW_218,2,Metro,68.9,Meeting NQS
+NSW_219,3,Metro,64.8,Meeting NQS
+NSW_220,3,Regional,63.2,Exceeding NQS
+NSW_221,3,Metro,78.6,Exceeding NQS
+NSW_222,1,Regional,53.2,Exceeding NQS
+NSW_223,5,Regional,64.7,Meeting NQS
+NSW_224,2,Regional,65.7,Working Towards NQS
+NSW_225,1,Metro,58.7,Meeting NQS
+NSW_226,4,Regional,62.0,Exceeding NQS
+NSW_227,1,Metro,53.0,Working Towards NQS
+NSW_228,2,Regional,60.9,Meeting NQS
+NSW_229,2,Regional,53.8,Meeting NQS
+NSW_230,5,Metro,72.1,Meeting NQS
+NSW_231,4,Metro,65.1,Meeting NQS
+NSW_232,4,Metro,71.3,Meeting NQS
+NSW_233,3,Metro,66.5,Meeting NQS
+NSW_234,4,Metro,63.7,Exceeding NQS
+NSW_235,5,Regional,78.4,Meeting NQS
+NSW_236,5,Regional,68.2,Meeting NQS
+NSW_237,4,Regional,66.2,Meeting NQS
+NSW_238,3,Metro,75.0,Exceeding NQS
+NSW_239,2,Regional,58.5,Exceeding NQS
+NSW_240,1,Regional,52.8,Meeting NQS
+NSW_241,2,Regional,57.0,Working Towards NQS
+NSW_242,4,Metro,74.2,Exceeding NQS
+NSW_243,1,Regional,52.7,Working Towards NQS
+NSW_244,4,Metro,62.8,Meeting NQS
+NSW_245,5,Regional,66.9,Meeting NQS
+NSW_246,5,Regional,69.6,Exceeding NQS
+NSW_247,2,Regional,58.6,Meeting NQS
+NSW_248,1,Regional,48.5,Meeting NQS
+NSW_249,5,Regional,72.7,Exceeding NQS
+NSW_250,2,Metro,60.3,Meeting NQS
+NSW_251,4,Regional,63.6,Meeting NQS
+NSW_252,5,Metro,74.0,Meeting NQS
+NSW_253,5,Metro,82.8,Exceeding NQS
+NSW_254,3,Metro,65.1,Exceeding NQS
+NSW_255,3,Metro,65.9,Meeting NQS
+NSW_256,2,Metro,65.7,Meeting NQS
+NSW_257,4,Metro,70.0,Meeting NQS
+NSW_258,3,Regional,65.4,Meeting NQS
+NSW_259,2,Metro,63.9,Meeting NQS
+NSW_260,2,Regional,54.0,Working Towards NQS
+NSW_261,1,Regional,57.1,Meeting NQS
+NSW_262,1,Regional,52.3,Exceeding NQS
+NSW_263,2,Metro,60.6,Meeting NQS
+NSW_264,3,Regional,63.3,Meeting NQS
+NSW_265,2,Metro,57.5,Meeting NQS
+NSW_266,1,Metro,60.9,Working Towards NQS
+NSW_267,2,Regional,62.5,Meeting NQS
+NSW_268,1,Metro,67.0,Meeting NQS
+NSW_269,1,Regional,52.8,Meeting NQS
+NSW_270,2,Regional,57.8,Meeting NQS
+NSW_271,3,Metro,73.5,Meeting NQS
+NSW_272,2,Metro,55.3,Meeting NQS
+NSW_273,1,Regional,52.5,Meeting NQS
+NSW_274,3,Metro,72.5,Exceeding NQS
+NSW_275,5,Metro,71.8,Meeting NQS
+NSW_276,5,Regional,81.7,Exceeding NQS
+NSW_277,5,Regional,70.2,Exceeding NQS
+NSW_278,2,Regional,54.9,Meeting NQS
+NSW_279,5,Metro,75.3,Exceeding NQS
+NSW_280,1,Regional,55.0,Meeting NQS
+NSW_281,2,Regional,57.1,Meeting NQS
+NSW_282,1,Metro,56.0,Meeting NQS
+NSW_283,4,Regional,68.3,Meeting NQS
+NSW_284,1,Metro,56.1,Meeting NQS
+NSW_285,3,Regional,59.6,Exceeding NQS
+NSW_286,1,Metro,57.9,Working Towards NQS
+NSW_287,5,Metro,74.7,Meeting NQS
+NSW_288,2,Regional,52.8,Meeting NQS
+NSW_289,3,Regional,64.8,Exceeding NQS
+NSW_290,5,Regional,71.6,Meeting NQS
+NSW_291,3,Metro,72.0,Meeting NQS
+NSW_292,5,Regional,70.2,Meeting NQS
+NSW_293,5,Metro,70.8,Meeting NQS
+NSW_294,1,Metro,54.6,Working Towards NQS
+NSW_295,4,Regional,72.7,Meeting NQS
+NSW_296,4,Metro,73.0,Working Towards NQS
+NSW_297,5,Regional,71.8,Exceeding NQS
+NSW_298,1,Metro,53.4,Meeting NQS
+NSW_299,5,Metro,72.9,Meeting NQS
+NSW_300,4,Regional,67.9,Exceeding NQS
